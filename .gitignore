@@ -1,0 +1,12 @@
+# Real configuration / secrets
+config.php
+.env
+
+# IDE files
+nbproject/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
